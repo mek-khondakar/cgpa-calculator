@@ -4,6 +4,12 @@ A credit-weighted GPA calculator with an editable current draft, semester histor
 
 **[Open live demo](https://mek-khondakar.github.io/cgpa-calculator/)** · [GitHub profile](https://github.com/mek-khondakar)
 
+## Desktop preview
+
+![Desktop preview of Gradefolio — GPA & CGPA Calculator](docs/desktop-preview.jpg)
+
+Captured from the live GitHub Pages deployment in a 1348 × 926 desktop browser.
+
 ## Features
 
 - Credit-weighted GPA and cumulative weighted CGPA
